@@ -1,0 +1,10 @@
+kompyuter_nomi = input("Kompyuter nomi: ")
+ram_hajmi = float(input("RAM hajmi (GB): "))
+ssd_hajmi = float(input("SSD hajmi (GB): "))
+protsessor_chastotasi = float(input("Protsessor chastotasi (GHz): "))
+
+print("\nKiritilgan ma'lumotlar:")
+print("Kompyuter nomi:", kompyuter_nomi, "| turi:", type(kompyuter_nomi))
+print("RAM hajmi (GB):", ram_hajmi, "| turi:", type(ram_hajmi))
+print("SSD hajmi (GB):", ssd_hajmi, "| turi:", type(ssd_hajmi))
+print("Protsessor chastotasi (GHz):", protsessor_chastotasi, "| turi:", type(protsessor_chastotasi))
